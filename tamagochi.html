@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tamagochi.css">
+    <title>Mascota Virtual</title>
+</head>
+<body>
+    <h1>Mascota Virtual</h1>
+
+<div id="contenedor">
+
+    <!-- DIV GRANDE -->
+    <div id="zonaMascota"
+         ondrop="dropHandler(event)"
+         ondragover="dragoverHandler(event)">
+         
+    </div>
+
+    <!-- LABELS -->
+    <div id="panel">
+        
+        <label id="lblHambre">Hambre: </label>
+        <label id="lblPorcentajeHambre">50% </label>
+        <br></br>
+        <label id="lblSueno">Sueño: </label>
+        <label id="lblPorcentajeSueno">3% </label>
+         <br></br>
+        <label id="lblSalud">Salud: </label>
+        <label id="lblPorcentajeSalud">3% </label>
+
+
+    </div>
+
+</div>
+
+<!-- OBJETOS -->
+<div id="objetos">
+
+    <!-- COMIDA -->
+    <img
+        id="comida"
+        class="objeto"
+        src="img/fresa.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+        
+    >
+
+    <!-- CAMA -->
+    <img
+        id="cama"
+        class="objeto"
+        src="img/pilow.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+    <!-- ENFERMO -->
+    <img
+        id="juego"
+        class="objeto"
+        src="img/medicina.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    
+    >
+     <!-- Jugar -->
+    <img
+    id="bola"
+    class="objeto"
+    src="img/bola.png"
+    draggable="true"
+    ondragstart="dragstartHandler(event)"
+>
+    </div>
+    
+
+</body>
+<SCRipt src="tamagochi.js">
+</SCRipt>
+</html>
+
+

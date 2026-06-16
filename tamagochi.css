@@ -1,0 +1,146 @@
+/* IMPORTAR FUENTES ESTÉTICAS Y REDONDITAS */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@700&display=swap');
+
+/* FONDO MÁGICO Y ESPONJOSO */
+body {
+    font-family: 'Fredoka One', cursive;
+    /* Fondo rosa */
+    background-color: #fff4f8;
+    background-image: radial-gradient(#ffe3ec 15%, transparent 16%), radial-gradient(#ffe3ec 15%, transparent 16%);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    color: #7d5363;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* TÍTULO */
+h1 {
+    color: #ff85b8;
+    font-size: 3.5em;
+    font-family: 'Fredoka One', cursive;
+    text-shadow: 
+        -3px -3px 0 #fff,  
+         3px -3px 0 #fff,
+        -3px  3px 0 #fff,
+         3px  3px 0 #fff,
+        4px 4px 0px #ffccd5,
+        6px 6px 15px rgba(255, 133, 184, 0.3);
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+/* EL CONTENEDOR PRINCIPAL */
+#contenedor {
+    width: auto;
+    min-width: 820px;
+    max-width: 950px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 50px; 
+    box-shadow: 
+        0 20px 0px #ffe5ec, 
+        0 35px 40px rgba(255, 182, 193, 0.4); 
+    border: 4px solid #ffd6e8;
+    position: relative;
+}
+
+#zonaMascota {
+    width: 460px;
+    height: 360px;
+    border: 6px dashed #ffb6c1;
+    border-radius: 35px;
+    background-color: #fffefe; 
+    background-image: url("img/belilu.png");
+    background-size: 65%; /* Mascota compacta y adorable */
+    background-repeat: no-repeat;
+    background-position: center bottom 25px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Sombra interna para dar profundidad de pantalla de juguete */
+    box-shadow: 
+        inset 0 0 25px rgba(255, 182, 193, 0.25),
+        0 10px 20px rgba(255, 182, 193, 0.1);
+}
+
+
+#panel {
+    text-align: left;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 22px;
+    background: linear-gradient(135deg, #fff5f8 0%, #ffeef3 100%);
+    padding: 30px 25px;
+    border-radius: 30px;
+    border: 3px solid #ffccd5;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.2);
+    width: 260px;
+}
+
+#panel label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    color: #85586f;
+}
+
+
+#panel label[id^="lblPorcentaje"] {
+    color: #ffffff;
+    background-color: #ff75a9; 
+    padding: 4px 14px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    font-family: 'Fredoka One', cursive; 
+    box-shadow: 0 4px 0px #e05387;
+}
+
+
+#objetos {
+    margin-top: 35px;
+    background-color: #ffffff;
+    padding: 18px 40px;
+    border-radius: 100px;
+    border: 4px dashed #ffccd5;
+    display: inline-block;
+    box-shadow: 
+        0 12px 0px #ffe5ec,
+        0 20px 25px rgba(255, 182, 193, 0.25);
+}
+
+
+.objeto {
+    width: 80px;
+    margin: 0 18px;
+    cursor: grab;
+   
+    transition: transform 0.4s cubic-bezier(0.68, -0.6 drag, 0.265, 1.55); 
+}
+
+/* EFECTO HOVER */
+.objeto:hover {
+    transform: scale(1.25) translateY(-5px) rotate(4deg); 
+    filter: drop-shadow(0 0 12px rgba(255, 105, 180, 0.8)); 
+}
+
+.objeto:active {
+    cursor: grabbing;
+    transform: scale(0.95) rotate(-4deg);
+}
+#zonaMascota.drag-encima {
+    background-color: #fff0f7; /* Cambia a un rosa claro místico */
+    border-color: #ff9ebb; /* El borde brilla más fuerte */
+    box-shadow: 
+        inset 0 0 40px rgba(219, 148, 255, 0.4), /* Brillo lila interno */
+        0 0 25px rgba(255, 127, 188, 0.6); /* Aura rosa externa */
+    transform: scale(1.02); /* Se infla un poquito como si cobrara vida */
+}
